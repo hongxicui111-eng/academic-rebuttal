@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Rebuttal"
+  short_description: "分析审稿意见，按证据起草和压缩英文回复，处理追问与 AC 总结"
+  default_prompt: "用 $academic-rebuttal 分析我提供的论文和审稿意见，先用中文列出关键争议和必要证据，再按会议限制逐位起草英文回复。"
